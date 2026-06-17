@@ -40,4 +40,4 @@ where = ["src"]
 addopts = ["--tb=short"]
 
 [dependency-groups]
-dev = ["pctx-client>=0.2.1", "langchain>=1.2.9"]
+dev = ["pctx-client>=0.2.1", "langchain>=1.3.9"]
